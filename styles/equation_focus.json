@@ -1,0 +1,21 @@
+{
+  "schema": "wave21.style/1",
+  "id": "equation_focus",
+  "name": "Equation Focus",
+  "palette": {
+    "bg": "#fdfdfd",
+    "surface": "#f0f2f5",
+    "ink": "#0d1117",
+    "ink_dim": "#57606a",
+    "accent": "#0969da",
+    "rule": "#d0d7de",
+    "reject": "#cf222e",
+    "accept": "#1a7f37"
+  },
+  "motion": {
+    "transition": "fade",
+    "easing": "cubic_out",
+    "grain": 0.0,
+    "vignette": 0.0
+  }
+}

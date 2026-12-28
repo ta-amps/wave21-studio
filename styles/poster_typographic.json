@@ -1,0 +1,21 @@
+{
+  "schema": "wave21.style/1",
+  "id": "poster_typographic",
+  "name": "Poster Typographic",
+  "palette": {
+    "bg": "#0a0a0a",
+    "surface": "#151515",
+    "ink": "#f2f2f2",
+    "ink_dim": "#8a8a8a",
+    "accent": "#ff4d00",
+    "rule": "#2e2e2e",
+    "reject": "#ff3b30",
+    "accept": "#32d74b"
+  },
+  "motion": {
+    "transition": "settle",
+    "easing": "cubic_out",
+    "grain": 0.035,
+    "vignette": 0.3
+  }
+}

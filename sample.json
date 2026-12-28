@@ -1,0 +1,9 @@
+{
+  "seed": 21,
+  "style": "isometric_circuit",
+  "scenes": [
+    {"kind": "hook_card", "t": 0.0, "d": 1.25, "text": "One edit.\nThree shots."},
+    {"kind": "isometric", "t": 1.25, "d": 1.5, "text": "Find the join"},
+    {"kind": "type_kinetic", "t": 2.75, "d": 1.25, "text": "CHECK THE CUT"}
+  ]
+}

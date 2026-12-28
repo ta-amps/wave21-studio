@@ -1,0 +1,27 @@
+{
+  "schema": "wave21.style/1",
+  "id": "negative_results",
+  "name": "Negative Results",
+  "palette": {
+    "bg": "#0b0d10",
+    "surface": "#14181d",
+    "ink": "#e8eaed",
+    "ink_dim": "#8b949e",
+    "accent": "#f0883e",
+    "rule": "#21262d",
+    "reject": "#f0883e",
+    "accept": "#3fb950"
+  },
+  "typography": {
+    "display": "Helvetica Neue",
+    "body": "Helvetica Neue",
+    "mono": "Menlo",
+    "serif": "Didot"
+  },
+  "motion": {
+    "transition": "hard_cut",
+    "easing": "back_out",
+    "grain": 0.012,
+    "vignette": 0.22
+  }
+}

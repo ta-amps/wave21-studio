@@ -1,0 +1,21 @@
+{
+  "schema": "wave21.style/1",
+  "id": "audio_wave",
+  "name": "Audio Wave",
+  "palette": {
+    "bg": "#0a0a0a",
+    "surface": "#111111",
+    "ink": "#ffffff",
+    "ink_dim": "#8b949e",
+    "accent": "#00ff9d",
+    "rule": "#1f1f1f",
+    "reject": "#ff2e63",
+    "accept": "#00ff9d"
+  },
+  "motion": {
+    "transition": "fade",
+    "easing": "cubic_out",
+    "grain": 0.0,
+    "vignette": 0.1
+  }
+}

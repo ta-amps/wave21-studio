@@ -1,0 +1,21 @@
+{
+  "schema": "wave21.style/1",
+  "id": "specsheet",
+  "name": "Specsheet",
+  "palette": {
+    "bg": "#0e1116",
+    "surface": "#1a1f27",
+    "ink": "#e6edf3",
+    "ink_dim": "#8b949e",
+    "accent": "#7ee787",
+    "rule": "#30363d",
+    "reject": "#f85149",
+    "accept": "#3fb950"
+  },
+  "motion": {
+    "transition": "fade",
+    "easing": "cubic_out",
+    "grain": 0.0,
+    "vignette": 0.12
+  }
+}

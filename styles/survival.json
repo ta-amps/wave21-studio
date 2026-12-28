@@ -1,0 +1,39 @@
+{
+  "schema": "wave21.style/1",
+  "id": "survival",
+  "name": "Animated Survival (measured from reference videos)",
+  "_measured": {
+    "sources": [
+      "ref_k_z3nxFsxyo (Stickman Survives) — 14.5 shots/min, 98% static",
+      "ref_SIZXW0ABD9g (StickFallout) — 34.2 shots/min, median 1.60s",
+      "ref_brWjBipZHVU (Tallyman) — 11.2 shots/min, 38% static"
+    ],
+    "palette_grammar": "desaturated warm grey field -> near-black (never pure) shadow -> ONE cold blue accent -> near-white highlight",
+    "note": "all three references share this grammar exactly. The warm grey is the subject; the blue is reserved for one thing per frame."
+  },
+  "palette": {
+    "bg": "#6e706d",
+    "surface": "#2c282a",
+    "ink": "#e2eaea",
+    "ink_dim": "#a8a69a",
+    "accent": "#393e95",
+    "rule": "#4a4744",
+    "reject": "#8b2f2a",
+    "accept": "#3d6b52"
+  },
+  "motion": {
+    "transition": "hard_cut",
+    "easing": "cubic_out",
+    "entry_ms": 90,
+    "exit_ms": 60,
+    "camera": "static",
+    "grain": 0.01,
+    "vignette": 0.14
+  },
+  "typography": {
+    "display": "Helvetica Neue",
+    "body": "Helvetica Neue",
+    "mono": "Menlo",
+    "serif": "Didot"
+  }
+}
